@@ -1,3 +1,14 @@
+> [!IMPORTANT]
+> **This repository is a fork of [alcorexchange/alcor-ui](https://github.com/alcorexchange/alcor-ui), the user interface of Alcor Exchange.** It is not an original Pixel Journey project, and it is not affiliated with, endorsed by, or maintained by the Alcor team. For the current Alcor interface and documentation, use [swap.alcor.exchange](https://swap.alcor.exchange) and [docs.alcor.exchange](https://docs.alcor.exchange).
+>
+> **Attribution:** The code and the README below were written by the Alcor Exchange authors and contributors (the upstream commit history is preserved). Thank you to them for publishing it.
+>
+> **Scope of this fork:** It is a snapshot of the upstream `master` branch as of upstream commit `e3392f5` (28 March 2025). Pixel Journey added two commits on 2 April 2025: a `wpixal` token icon (`assets/tokens/wax/wpixal_pixeljourney.png`) and extra entries in `assets/fundamentals/wax.json`. Nothing else was changed. It has no Pixel Journey CI, has not been kept in sync with upstream, and should not be treated as a maintained or deployable copy of Alcor. It still uses the upstream wallet libraries (including eosjs-based and Scatter integrations), which are not Pixel Journey's current WharfKit standard.
+>
+> **License:** Neither this fork nor the upstream repository contains a LICENSE file, and GitHub detects no license for either. No license is granted here. Under default copyright, the upstream authors keep their rights, so ask them before reusing, modifying or redistributing this code. Pixel Journey does not relicense it.
+
+---
+
 # The first listing free decentralized exchange.
 Documentation: [docs.alcor.exchange](https://docs.alcor.exchange)
 
