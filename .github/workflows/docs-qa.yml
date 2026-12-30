@@ -1,0 +1,13 @@
+name: Docs QA
+
+on:
+  pull_request:
+  push:
+    branches: [master]
+
+permissions:
+  contents: read
+
+jobs:
+  docs:
+    uses: pixel-journey/pixel-journey-standards/.github/workflows/reusable-docs-qa.yml@reusable-ci-v1.1.0
